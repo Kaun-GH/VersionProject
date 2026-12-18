@@ -98,7 +98,7 @@ menu {
 .overlay {
   position: absolute;
   left: -10dvw;
-  top: -28dvh;
+  top: -40dvh;
   width: 30dvw;
   height: 120dvh;
   background-image: 
@@ -241,7 +241,7 @@ aside li {
 
 .data__img {
     margin-left: 25vw;
-    width: 50%;
+    width: 40%;
     height: auto;
 }
 
