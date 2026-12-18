@@ -1,75 +1,28 @@
-# React + TypeScript + Vite
+# Version Project — a learning web project where I tried to recreate a game update website in the style of PGR (Punishing: Gray Raven).
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📌 About the Project
+Version Project is a website that mimics a version update / patch notes page for a game in the style of PGR. The project was built for educational purposes: to study how a real update website is structured and to try recreating a similar interface from scratch. The website is responsive and adapts to different screen sizes — from large desktop monitors to small phones.
 
-Currently, two official plugins are available:
+⚠️ Important: all images, logos, and characters used in this project belong to PGR (Punishing: Gray Raven) and their respective owners. The project is non-commercial and was created for educational purposes only.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🎯 Goal
+--Study the structure and design of a real game update website in the PGR style.
 
-## React Compiler
+--Build a similar website, as close to the original look as possible.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+--Practice layout and modern frontend development skills.
 
-## Expanding the ESLint configuration
+📄 License
+This project was created for educational purposes and is not intended for commercial use.
+All images and materials related to PGR (Punishing: Gray Raven) belong to their respective owners.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+🛠️ Technologies TypeScript + React
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## [You can try it](https://kaun-gh.github.io/VersionProject)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 📸 Screenshots
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+<img width="1366" height="602" alt="VersionProject-home" src="https://github.com/user-attachments/assets/98172c95-e4e3-45e5-92f0-2ba174ac211b" />
+<img width="1366" height="595" alt="VersionProject-Othres" src="https://github.com/user-attachments/assets/a4ce691a-823d-4236-8adf-b798a79442a2" />
+<img width="1366" height="601" alt="VersionProject-Data" src="https://github.com/user-attachments/assets/3de4490d-f787-48dc-974c-b79ce8d20ae7" />
+<img width="1366" height="584" alt="VersionProject-News" src="https://github.com/user-attachments/assets/d4b581a1-6aed-4376-afac-91bf1a601fa5" />
